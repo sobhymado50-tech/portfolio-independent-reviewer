@@ -1,0 +1,63 @@
+# Portfolio Review Scope
+
+## 1. Approved Portfolio
+
+### Loqta Main
+- Strategic priority: highest.
+- Review customer and restaurant journeys.
+- Review marketplace functionality and offer discovery.
+- Review subscriptions, commissions, loyalty, and notifications.
+- Check Arabic RTL, accessibility, responsiveness, and error handling.
+- Verify evidence for integrations and automated workflows.
+
+### San3a
+- Review customer, technician, and contractor journeys.
+- Review service requests, provider subscriptions, and matching.
+- Review identity and verification workflows.
+- Review payment-related logic without executing real transactions.
+- Review navigation, usability, RTL, and accessibility.
+- Verify role-based permissions and automated tests.
+
+### CFO Insights Website
+- Review website user journeys only.
+- Review Home, Services, Who We Help, About, Insights, and Contact.
+- Review Client Brief and public client sign-in journeys.
+- Review Account, Privacy, and Terms pages.
+- Identify placeholders, incomplete interactions, and UX issues.
+- Do not expand the scope into the internal audit portal.
+
+## 2. Related Research Repository
+The Loqta restaurant-growth research repository may be reviewed when explicitly assigned.
+
+Review focus:
+- Public-source evidence.
+- Source URLs and verification dates.
+- Data completeness and duplicate detection.
+- Accurate lead status.
+- No unauthorized outreach.
+
+## 3. Excluded Scope
+Until explicitly approved:
+- Khidma.
+- Loqta Modah.
+- CFO internal audit portal expansion.
+- Unapproved new products or business lines.
+
+## 4. Portfolio Priorities
+Effort allocation:
+- Loqta Main: 70%.
+- San3a: 20%.
+- CFO Insights Website: 10%.
+
+All three approved ecosystems continue in parallel.
+
+## 5. Scope Change Control
+Any material scope change must be documented with:
+- Requested change.
+- Business reason.
+- Affected systems.
+- Cost and risk implications.
+- Required decision owner.
+- Approval evidence.
+
+The reviewer must not silently expand the assigned scope.
