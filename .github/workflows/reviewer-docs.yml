@@ -1,0 +1,40 @@
+name: Reviewer Documentation Integrity
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  docs-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Verify required documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          required=(
+            README.md
+            docs/REVIEWER_CHARTER.md
+            docs/PORTFOLIO_SCOPE.md
+            docs/REVIEW_CHECKLIST.md
+            docs/RISK_CLASSIFICATION.md
+            templates/REVIEW_REPORT.md
+            templates/HANDOVER.md
+          )
+          for file in "${required[@]}"; do
+            test -s "$file" || { echo "Missing or empty required file: $file"; exit 1; }
+          done
+          grep -Fq 'docs/REVIEWER_CHARTER.md' README.md
+          grep -Fq 'docs/PORTFOLIO_SCOPE.md' README.md
+          grep -Fq 'docs/REVIEW_CHECKLIST.md' README.md
+          grep -Fq 'docs/RISK_CLASSIFICATION.md' README.md
+          grep -Fq 'templates/REVIEW_REPORT.md' README.md
+          grep -Fq 'templates/HANDOVER.md' README.md
+          echo "All required reviewer documents exist and are referenced."
